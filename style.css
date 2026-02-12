@@ -1,0 +1,214 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+
+:root{
+    --bg-color:#6C698Dv;
+    --card-color:#547792;
+    --text-color:#ffffffd5;
+    --accent1:#FAB95B;
+    --accent2:#E5D9B6;
+    --accent3:#AA968A;
+}
+
+/* ===== Body ===== */
+body{
+    background:var(--bg-color);
+    color:var(--text-color);
+    line-height:1.7;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:var(--card-color);
+    box-shadow:0 4px 15px rgba(0,0,0,0.4);
+    position:sticky;
+    top:0;
+    height: 70px;
+    z-index:1000;
+}
+
+section{
+    scroll-margin-top: 100px;
+}
+nav img{
+    border-radius:35%;
+    border:3px solid var(--accent2);
+    transition:0.4s;
+    width: 3%;
+}
+
+nav img:hover{
+    transform:scale(1.10);
+}
+
+nav h1{
+    color:var(--accent1);
+    font-weight:600;
+}
+
+/* Navigation */
+#navig{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+#navig a{
+    text-decoration:none;
+    color:var(--text-color);
+    font-weight:500;
+    transition:0.3s;
+}
+
+#navig a:hover{
+    color:var(--accent2);
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+    width:80%;
+    margin:50px auto;
+    padding:40px;
+    background:var(--card-color);
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+section:hover{
+    transform:translateY(-6px);
+}
+
+/* Headings */
+h2{
+    margin-bottom:15px;
+    color:var(--accent1);
+    border-left:4px solid var(--accent1);
+    padding-left:10px;
+}
+
+h3{
+    margin-top:15px;
+    color:var(--accent2);
+}
+
+/* Paragraph */
+p{
+    margin-bottom:12px;
+}
+
+/* Lists */
+ul{
+    margin-left:20px;
+    margin-top:10px;
+}
+
+ul li{
+    margin-bottom:8px;
+    transition:0.3s;
+}
+
+ul li:hover{
+    color:var(--accent2);
+}
+
+/* ================= CONTACT FORM ================= */
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-top:15px;
+}
+
+input, textarea{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    background:#8ae99f;
+    color:white;
+    font-size:15px;
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+/* Submit Button */
+button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(45deg,var(--accent1),var(--accent2));
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    #navig{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    section{
+        width:95%;
+    }
+}
+/* Footer Styling */
+footer {
+    background-color: #222;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+footer ul li a:hover {
+    color: #00bcd4;
+}
+
+    
